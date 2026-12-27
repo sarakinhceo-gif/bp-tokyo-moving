@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nrb-mapo-hub.xyz/sitemap.xml
-Sitemap: https://nrb-mapo-hub.xyz/sitemap-pages.xml
 Sitemap: https://nrb-mapo-hub.xyz/sitemap-index.xml
+
+Sitemap: https://nrb-mapo-hub.xyz/sitemap-pages.xml
